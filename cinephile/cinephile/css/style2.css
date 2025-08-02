@@ -1,0 +1,208 @@
+* {
+    font-family: BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+  }
+  
+  body {
+    background-color:#000000;
+    margin: 0;
+    font-family: Arial, sans-serif; /* Ganti dengan font yang diinginkan */
+  }
+  
+  p, h2{
+    color: white;
+  }
+
+  .spotlight{
+    background-color: #2b2b2b;
+    border-radius: 10px;
+  }
+
+  .aboutus{
+    margin-left: auto;
+    margin-right: auto;
+    width: 90%;
+  }
+
+  .main {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url(../img/bg5.jpg);
+    background-size: cover;
+    background-position: center;
+    position: relative; /* Tambahkan ini untuk menempatkan konten dengan benar */
+  }
+  
+  .navbar {
+    width: 100%;
+    margin: 0;
+    padding: 20px 0; /* Ubah padding agar lebih proporsional */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .navbar ul {
+    list-style: none; /* Perbaiki selector agar berfungsi dengan baik */
+  }
+  
+  .navbar ul li {
+    display: inline-block;
+    margin: 0 20px;
+    position: relative;
+  }
+  
+  .navbar ul li a {
+    color: white;
+    text-transform: uppercase;
+  }
+  
+  .navbar ul li::after {
+    content: '';
+    height: 3px;
+    width: 0;
+    background: rgb(242, 236, 236);
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    transition: width 0.5s ease; /* Ubah transition agar lebih halus */
+  }
+  
+  .navbar ul li:hover::after {
+    width: 100%;
+  }
+
+  .navbar-scrolled{
+    background-color: #193b8b;
+  }
+  
+  .navbar-not-scrolled{
+    background-color: rgba(0, 0, 0, 0);
+  }
+
+  .content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #ffff;
+    width: 80%; /* Ubah lebar konten agar lebih proporsional */
+    
+  }
+  
+  .container{
+    border: 1px solid rgb(43, 43, 43);
+    background-color: #121212;
+    border-radius: 10px;
+  }
+  
+  .content p {
+    margin: 20px auto;
+    font-weight: 900;
+    line-height: 0.5;
+  }
+  button {
+      width: 200px;
+      margin: 20px 10px;
+      padding: 15px 0;
+      text-align: center;
+      text-transform: uppercase;
+      font-weight: bold;
+      color: white;
+      background: transparent;
+      border: 2px solid white;
+      position: relative;
+      cursor: pointer;
+      border-radius: 10px;
+      overflow: hidden;
+  }
+  span {
+      height: 100%;
+      width: 0;
+      left: 0;
+      bottom: 0;
+      z-index: -1;
+      position: absolute;
+      border-radius: 10px;
+      background: #f2eded;
+      transition: 0.5s;
+  }
+  button:hover span {
+     width: 100%;
+  }
+  
+  /* Card styles */
+  .card {
+      width: 18rem;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      background-color: #193b8b;
+    }
+    
+    .card img {
+      width: 100%;
+      border-top-left-radius: 5px;
+      border-top-right-radius: 5px;
+    }
+    
+    .card-body {
+      padding: 15px;
+      background-color: #fff;
+    }
+    
+    .card-title {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    
+    .card-text {
+      color: #070707;
+    }
+    
+    .card .btn-primary {
+      background-color: #193b8b;
+      color: #fff;
+      border: none;
+      padding: 8px 15px;
+      text-decoration: none;
+    }
+    
+    .card .btn-primary:hover {
+      background-color: #100e0e;
+    }
+    
+    .contact-form input,
+    .contact-form textarea {
+      width: 200%;
+      padding: 10px;
+      margin-bottom: 15px;
+    }
+    
+    .contact-form button {
+      padding: 10px 20px;
+      background-color: #000;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+  
+    .contact-form{
+      display: flex;
+      margin-left: auto;
+      margin-right: auto;
+      background-color: #fff;
+      padding: 20px;
+      margin-bottom: 30px;
+      text-align: center;
+      width: 50%;
+    }
+    .footer{
+      background-color: #193b8b;
+      width: 100%;
+      height: 100px;
+  }
+  

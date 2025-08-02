@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I_Found</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        #sidebar {
+            width: 220px;
+            height: 100%;
+            background-color: #3300ff;
+            position: fixed;
+            left: 0;
+            top: 0;
+            overflow-x: hidden;
+            padding-top: 20px;
+            border-right: 1px solid #ddd;
+        }
+        #sidebar img {
+            width: 80%;
+            display: block;
+            margin: 0 auto 20px;
+        }
+        #sidebar a {
+            padding: 10px 15px;
+            text-decoration: none;
+            font-size: 18px;
+            color: #fff;
+            display: block;
+        }
+        #sidebar a:hover {
+            background-color: #555;
+        }
+        #content {
+            margin-left: 220px;
+            padding: 20px;
+            border-bottom: 1px solid #ddd;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Menggunakan CSS Grid */
+            grid-gap: 20px;
+        }
+        #search {
+            text-align: center;
+            margin-bottom: 20px; /* Tambahkan margin bottom */
+        }
+        #search input[type="text"],
+        #search input[type="submit"],
+        #search button {
+            vertical-align: middle;
+        }
+        #search input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        #search input[type="submit"],
+        #search button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+        #search input[type="submit"]:hover,
+        #search button:hover {
+            background-color: #0056b3;
+        }
+        /* Tambahkan style untuk perkecil gambar */
+        .gambar img {
+            max-width: 100%;
+            max-height: 100%;
+            transform: scale(0.5); /* Perkecil gambar menjadi setengah ukuran */
+        }
+        /* Style untuk deskripsi barang hilang */
+        .deskripsi {
+            margin-top: 10px;
+        }
+        .deskripsi p {
+            margin: 5px 0;
+        }
+        /* Style untuk tombol "Terbaru", "Mungkin Anda Cari", dan "Terlama" */
+        button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-right: 10px;
+            margin-bottom: 10px; /* Tambahkan margin bottom */
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        /* Style untuk container kotak barang */
+        .barang-container {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .barang-img {
+            width: 50%;
+            height: auto;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+        .barang-container:hover .barang-img {
+            transform: scale(1.1);
+        }
+        .klaim-btn {
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #007bff;
+            color: white;
+            padding: 8px 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .klaim-btn:hover {
+            background-color: #0056b3;
+        }
+        /* Style untuk pencarian helm tersusun ke samping */
+        .pencarian-helm {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-top: 20px; /* Tambahkan margin top */
+        }
+        .pencarian-helm .barang-container {
+            width: calc(50% - 10px); /* Dibagi menjadi 2 kolom dengan jarak 10px */
+            margin-bottom: 20px;
+        }
+        /* Style untuk container pencarian barang hilang */
+        .pencarian-barang-hilang {
+            width: 100%;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .pencarian-barang-hilang form {
+            margin-bottom: 10px;
+        }
+        .pencarian-barang-hilang button {
+            margin-bottom: 10px;
+        }
+        /* Style untuk container hasil pencarian */
+        .hasil-pencarian {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .hasil-pencarian ul {
+            list-style: none;
+            padding: 0;
+        }
+        .hasil-pencarian ul li {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div id="sidebar">
+        <img src="Logo.png" alt="Logo">
+        <a href="#profile">Profil</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#i-lost">i-lost</a>
+        <a href="#i-found">i-found</a>
+        <!-- Tambahkan gambar motivasi di ujung kiri bawah -->
+        <img id="motivation-img" src="Motivasi.png" alt="Motivasi">
+    </div>
+    <!-- Pindahkan area pencarian ke bawah sidebar -->
+    <div id="content">
+        <h2>Informasi Pencarian Barang Hilang</h2>
+        <!-- Tempatkan form pencarian di sini -->
+        <!-- Tempatkan konten hasil pencarian di sini --> 
+    </div>
+    <div class="pencarian-barang-hilang">
+        <form action="#" method="GET">
+            <input type="text" name="search" placeholder="Cari...">
+            <input type="submit" value="Cari">
+        </form>
+        <!-- Tombol "Terbaru", "Mungkin Anda Cari", dan "Terlama" dipindahkan ke sini -->
+        <button>Terbaru</button>
+        <button>Mungkin Anda Cari</button>
+        <button>Terlama</button>
+    </div>
+</body>
+</html>
